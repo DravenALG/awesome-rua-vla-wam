@@ -871,6 +871,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Benchmark / Environment
 
+- **BotsTest AI Lab**, BotsTest AI Lab: Zero-Install Browser Robotics Simulation Workbench with MuJoCo 4.2.0 WASM, Rapier3D, 74 Menagerie Robots, 3-Tier Tasks, and VLA Policy Evaluation. [![Website](https://img.shields.io/badge/Website-Link-blue.svg)](https://ai.botstest.com/)
+
 - **Modo**, Modo: An Open Simulator for Checking Whether Robot World Models Rank Policies Like Physics. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://huggingface.co/spaces/clickpclick/modo-pusht-env) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/CLICKPCLICK/modo-sim)
 
 - **EmbodiVerse**, EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments. [![arXiv](https://img.shields.io/badge/arXiv-2612.04362-b31b1b.svg)](https://arxiv.org/abs/2612.04362) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://embodiverse.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/MirroS-Lab/EmbodiVerse)
