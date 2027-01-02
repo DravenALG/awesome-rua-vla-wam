@@ -103,6 +103,10 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 
 ## Robot-Use Agents
 
+- **DuoRUA**, DuoRUA: Full-Duplex Human-Robot Interaction While Acting. [![arXiv](https://img.shields.io/badge/arXiv-2612.46803-b31b1b.svg)](https://arxiv.org/abs/2612.46803) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wire-byte.github.io/DuoRUA/)
+
+- **GoodRUA**, GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.44628-b31b1b.svg)](https://arxiv.org/abs/2612.44628)
+
 - **RUA-R1**, RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.41437-b31b1b.svg)](https://arxiv.org/abs/2612.41437) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rua-r1.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1)
 
 - **WEDex**, WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World? [![arXiv](https://img.shields.io/badge/arXiv-2612.40532-b31b1b.svg)](https://arxiv.org/abs/2612.40532) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worldengine.ai/wedex/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/worldEngineDev/WEDex-Harness)
@@ -116,6 +120,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 - **AsyncRUA**, Keep Moving, Robot. [![arXiv](https://img.shields.io/badge/arXiv-2612.35234-b31b1b.svg)](https://arxiv.org/abs/2612.35234) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://suhzhang.github.io/AsyncRUA/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/SuhZhang/AsyncRUA)
 
 - **Datum**, Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.35146-b31b1b.svg)](https://arxiv.org/abs/2612.35146) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bennidict23.github.io/Datum-4B/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/bennidict23/Datum-4B)
+
+- **LiveRUA**, LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.34811-b31b1b.svg)](https://arxiv.org/abs/2612.34811) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://boss-server-ops.github.io/LiveRUA-Page/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/boss-server-ops/LiveRUA)
 
 - **AuroRUA**, AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning. [![arXiv](https://img.shields.io/badge/arXiv-2612.31345-b31b1b.svg)](https://arxiv.org/abs/2612.31345) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://auro-rua.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/ruili3/auro-rua)
 
@@ -138,6 +144,8 @@ Human Action Pretraining (HAP) methods pretrain robot policies on human behavior
 - **Lento 1.0**, Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces. [![arXiv](https://img.shields.io/badge/arXiv-2612.18627-b31b1b.svg)](https://arxiv.org/abs/2612.18627) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lento-1.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/RLinf/RPent)
 
 - **PyRUA-Coder 1.0**, PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.17172-b31b1b.svg)](https://arxiv.org/abs/2612.17172) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dagroup-pku.github.io/PyRUA-Lean/coder/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
+
+- **Unified-RUA**, Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.16356-b31b1b.svg)](https://arxiv.org/abs/2612.16356) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://altman-conquer.github.io/unified-rua/)
 
 - **Robota-RSI**, Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.13193-b31b1b.svg)](https://arxiv.org/abs/2612.13193) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robota-ai.github.io/robota-rsi/) [![Code](https://img.shields.io/badge/Code-Link-black)](https://github.com/robota-ai/robota)
 
